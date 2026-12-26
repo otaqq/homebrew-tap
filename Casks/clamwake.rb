@@ -1,6 +1,6 @@
 cask "clamwake" do
-  version "0.1.1"
-  sha256 "500557c0fcd4c67f9e447f0b8337d5362caa5fcf3eae0768bda550211d498c65"
+  version "0.1.2"
+  sha256 "e31a38b42d2d994936f977abf415f686dd938134d37f869c6d787cfd0fb17351"
 
   url "https://github.com/otaqq/clamwake/archive/refs/tags/v#{version}.tar.gz"
   name "clamwake"
